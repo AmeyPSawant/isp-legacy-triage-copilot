@@ -1,0 +1,9 @@
+# Real FCC internet-complaint issue -> internal category.
+# Keys must match the exact issue strings printed by fetch_fcc_complaints.py.
+'Billing': BILLING_SYNC_MISMATCH
+'Availability': SERVICEABILITY_DISPUTE
+'Speed': PERFORMANCE_DEGRADATION
+'Interference': PERFORMANCE_DEGRADATION
+'Equipment': SERVICEABILITY_DISPUTE
+'Open Internet/Net Neutrality': OUT_OF_SCOPE
+'Privacy': OUT_OF_SCOPE
