@@ -1,0 +1,404 @@
+state,issue,n
+,Availability,91
+,Billing,76
+,Equipment,9
+,Interference,2
+,Privacy,10
+,Speed,4
+AK,Availability,357
+AK,Billing,395
+AK,Equipment,59
+AK,Interference,114
+AK,Open Internet/Net Neutrality,115
+AK,Privacy,90
+AK,Speed,182
+AL,Availability,2973
+AL,Billing,2409
+AL,Equipment,542
+AL,Interference,590
+AL,Open Internet/Net Neutrality,386
+AL,Privacy,481
+AL,Speed,1021
+AR,Availability,2009
+AR,Billing,1843
+AR,Equipment,415
+AR,Interference,381
+AR,Open Internet/Net Neutrality,278
+AR,Privacy,215
+AR,Speed,1056
+AS,Availability,33
+AS,Billing,12
+AS,Interference,5
+AS,Open Internet/Net Neutrality,14
+AS,Privacy,6
+AS,Speed,13
+AZ,Availability,5106
+AZ,Billing,5826
+AZ,Equipment,938
+AZ,Interference,1426
+AZ,Open Internet/Net Neutrality,852
+AZ,Privacy,757
+AZ,Speed,2628
+CA,Availability,17379
+CA,Billing,29483
+CA,Equipment,4052
+CA,Interference,4631
+CA,Open Internet/Net Neutrality,5606
+CA,Privacy,5136
+CA,Speed,6997
+CO,Availability,3195
+CO,Billing,5134
+CO,Equipment,752
+CO,Interference,843
+CO,Open Internet/Net Neutrality,1398
+CO,Privacy,840
+CO,Speed,1405
+CT,Availability,1795
+CT,Billing,2629
+CT,Equipment,441
+CT,Interference,441
+CT,Open Internet/Net Neutrality,346
+CT,Privacy,368
+CT,Speed,659
+DC,Availability,556
+DC,Billing,1015
+DC,Equipment,128
+DC,Interference,1251
+DC,Open Internet/Net Neutrality,140
+DC,Privacy,221
+DC,Speed,192
+DE,Availability,589
+DE,Billing,617
+DE,Equipment,158
+DE,Interference,156
+DE,Open Internet/Net Neutrality,107
+DE,Privacy,133
+DE,Speed,158
+FL,Availability,14046
+FL,Billing,19943
+FL,Equipment,3813
+FL,Interference,3491
+FL,Open Internet/Net Neutrality,3142
+FL,Privacy,2642
+FL,Speed,4677
+GA,Availability,7385
+GA,Billing,9280
+GA,Equipment,1854
+GA,Interference,1683
+GA,Open Internet/Net Neutrality,1712
+GA,Privacy,997
+GA,Speed,2773
+GU,Availability,14
+GU,Billing,6
+GU,Equipment,3
+GU,Interference,2
+GU,Open Internet/Net Neutrality,8
+GU,Privacy,7
+GU,Speed,8
+HI,Availability,306
+HI,Billing,428
+HI,Equipment,57
+HI,Interference,88
+HI,Open Internet/Net Neutrality,124
+HI,Privacy,105
+HI,Speed,85
+IA,Availability,1078
+IA,Billing,943
+IA,Equipment,225
+IA,Interference,281
+IA,Open Internet/Net Neutrality,248
+IA,Privacy,236
+IA,Speed,596
+ID,Availability,662
+ID,Billing,915
+ID,Equipment,140
+ID,Interference,195
+ID,Open Internet/Net Neutrality,223
+ID,Privacy,143
+ID,Speed,346
+IL,Availability,5259
+IL,Billing,8611
+IL,Equipment,1501
+IL,Interference,1759
+IL,Open Internet/Net Neutrality,1961
+IL,Privacy,1392
+IL,Speed,2217
+IN,Availability,2944
+IN,Billing,3735
+IN,Equipment,888
+IN,Interference,728
+IN,Open Internet/Net Neutrality,696
+IN,Privacy,484
+IN,Speed,1197
+KS,Availability,1641
+KS,Billing,1160
+KS,Equipment,218
+KS,Interference,252
+KS,Open Internet/Net Neutrality,194
+KS,Privacy,248
+KS,Speed,465
+KY,Availability,2754
+KY,Billing,2034
+KY,Equipment,569
+KY,Interference,521
+KY,Open Internet/Net Neutrality,272
+KY,Privacy,278
+KY,Speed,1217
+LA,Availability,3692
+LA,Billing,2879
+LA,Equipment,678
+LA,Interference,826
+LA,Open Internet/Net Neutrality,305
+LA,Privacy,590
+LA,Speed,1760
+MA,Availability,1822
+MA,Billing,3181
+MA,Equipment,434
+MA,Interference,532
+MA,Open Internet/Net Neutrality,956
+MA,Privacy,639
+MA,Speed,654
+MD,Availability,2737
+MD,Billing,3987
+MD,Equipment,702
+MD,Interference,1066
+MD,Open Internet/Net Neutrality,613
+MD,Privacy,781
+MD,Speed,909
+ME,Availability,648
+ME,Billing,843
+ME,Equipment,131
+ME,Interference,108
+ME,Open Internet/Net Neutrality,173
+ME,Privacy,120
+ME,Speed,256
+MI,Availability,4465
+MI,Billing,6779
+MI,Equipment,1123
+MI,Interference,1094
+MI,Open Internet/Net Neutrality,1432
+MI,Privacy,874
+MI,Speed,2045
+MN,Availability,1868
+MN,Billing,2968
+MN,Equipment,574
+MN,Interference,409
+MN,Open Internet/Net Neutrality,950
+MN,Privacy,783
+MN,Speed,834
+MO,Availability,3062
+MO,Billing,2866
+MO,Equipment,649
+MO,Interference,599
+MO,Open Internet/Net Neutrality,443
+MO,Privacy,950
+MO,Speed,1281
+MP,Availability,7
+MP,Billing,3
+MP,Equipment,2
+MP,Interference,2
+MP,Privacy,1
+MP,Speed,5
+MS,Availability,1785
+MS,Billing,1338
+MS,Equipment,302
+MS,Interference,292
+MS,Open Internet/Net Neutrality,220
+MS,Privacy,177
+MS,Speed,1004
+MT,Availability,384
+MT,Billing,450
+MT,Equipment,71
+MT,Interference,88
+MT,Open Internet/Net Neutrality,76
+MT,Privacy,84
+MT,Speed,237
+NC,Availability,6253
+NC,Billing,6177
+NC,Equipment,1368
+NC,Interference,1231
+NC,Open Internet/Net Neutrality,623
+NC,Privacy,1009
+NC,Speed,2292
+ND,Availability,107
+ND,Billing,104
+ND,Equipment,25
+ND,Interference,43
+ND,Open Internet/Net Neutrality,33
+ND,Privacy,41
+ND,Speed,30
+NE,Availability,734
+NE,Billing,847
+NE,Equipment,168
+NE,Interference,185
+NE,Open Internet/Net Neutrality,283
+NE,Privacy,114
+NE,Speed,331
+NH,Availability,567
+NH,Billing,741
+NH,Equipment,166
+NH,Interference,170
+NH,Open Internet/Net Neutrality,190
+NH,Privacy,169
+NH,Speed,215
+NJ,Availability,4426
+NJ,Billing,6392
+NJ,Equipment,1102
+NJ,Interference,1149
+NJ,Open Internet/Net Neutrality,776
+NJ,Privacy,1099
+NJ,Speed,1680
+NM,Availability,1015
+NM,Billing,1323
+NM,Equipment,227
+NM,Interference,330
+NM,Open Internet/Net Neutrality,318
+NM,Privacy,317
+NM,Speed,446
+NV,Availability,1711
+NV,Billing,2435
+NV,Equipment,348
+NV,Interference,634
+NV,Open Internet/Net Neutrality,219
+NV,Privacy,435
+NV,Speed,941
+NY,Availability,9413
+NY,Billing,13459
+NY,Equipment,3053
+NY,Interference,2614
+NY,Open Internet/Net Neutrality,1587
+NY,Privacy,2246
+NY,Speed,3379
+OH,Availability,6044
+OH,Billing,6289
+OH,Equipment,1504
+OH,Interference,1440
+OH,Open Internet/Net Neutrality,871
+OH,Privacy,1001
+OH,Speed,2223
+OK,Availability,1952
+OK,Billing,2108
+OK,Equipment,413
+OK,Interference,566
+OK,Open Internet/Net Neutrality,245
+OK,Privacy,352
+OK,Speed,1059
+OR,Availability,2082
+OR,Billing,3801
+OR,Equipment,445
+OR,Interference,553
+OR,Open Internet/Net Neutrality,1206
+OR,Privacy,569
+OR,Speed,780
+PA,Availability,6307
+PA,Billing,7665
+PA,Equipment,1605
+PA,Interference,1771
+PA,Open Internet/Net Neutrality,1366
+PA,Privacy,1242
+PA,Speed,2743
+PR,Availability,934
+PR,Billing,814
+PR,Equipment,112
+PR,Interference,134
+PR,Open Internet/Net Neutrality,28
+PR,Privacy,82
+PR,Speed,501
+RI,Availability,261
+RI,Billing,401
+RI,Equipment,37
+RI,Interference,141
+RI,Open Internet/Net Neutrality,95
+RI,Privacy,335
+RI,Speed,92
+SC,Availability,2524
+SC,Billing,2550
+SC,Equipment,557
+SC,Interference,490
+SC,Open Internet/Net Neutrality,388
+SC,Privacy,399
+SC,Speed,686
+SD,Availability,186
+SD,Billing,155
+SD,Equipment,38
+SD,Interference,40
+SD,Open Internet/Net Neutrality,43
+SD,Privacy,50
+SD,Speed,66
+TN,Availability,3704
+TN,Billing,4737
+TN,Equipment,799
+TN,Interference,746
+TN,Open Internet/Net Neutrality,1080
+TN,Privacy,600
+TN,Speed,1303
+TX,Availability,15609
+TX,Billing,17979
+TX,Equipment,3590
+TX,Interference,3493
+TX,Open Internet/Net Neutrality,2317
+TX,Privacy,2869
+TX,Speed,6230
+UT,Availability,784
+UT,Billing,1479
+UT,Equipment,203
+UT,Interference,225
+UT,Open Internet/Net Neutrality,554
+UT,Privacy,242
+UT,Speed,346
+VA,Availability,5082
+VA,Billing,5296
+VA,Equipment,1171
+VA,Interference,1161
+VA,Open Internet/Net Neutrality,837
+VA,Privacy,1133
+VA,Speed,2156
+VI,Availability,44
+VI,Billing,27
+VI,Equipment,3
+VI,Interference,9
+VI,Open Internet/Net Neutrality,5
+VI,Privacy,13
+VI,Speed,29
+VT,Availability,322
+VT,Billing,298
+VT,Equipment,70
+VT,Interference,61
+VT,Open Internet/Net Neutrality,100
+VT,Privacy,47
+VT,Speed,121
+WA,Availability,4475
+WA,Billing,6809
+WA,Equipment,838
+WA,Interference,1144
+WA,Open Internet/Net Neutrality,2198
+WA,Privacy,1053
+WA,Speed,1923
+WI,Availability,2192
+WI,Billing,2792
+WI,Equipment,424
+WI,Interference,708
+WI,Open Internet/Net Neutrality,410
+WI,Privacy,417
+WI,Speed,1034
+WV,Availability,2724
+WV,Billing,1836
+WV,Equipment,527
+WV,Interference,523
+WV,Open Internet/Net Neutrality,162
+WV,Privacy,199
+WV,Speed,1405
+WY,Availability,122
+WY,Billing,173
+WY,Equipment,40
+WY,Interference,36
+WY,Open Internet/Net Neutrality,26
+WY,Privacy,44
+WY,Speed,90
+,Availability,373
+,Billing,123
+,Equipment,17
+,Interference,36
+,Open Internet/Net Neutrality,302
+,Privacy,85
+,Speed,31

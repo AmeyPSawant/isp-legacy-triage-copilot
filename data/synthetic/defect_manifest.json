@@ -1,0 +1,7 @@
+{
+  "duplicate_acct": 45,
+  "bad_zip": 60,
+  "plan_alias": 120,
+  "bad_date": 300,
+  "missing_tract": 90
+}
