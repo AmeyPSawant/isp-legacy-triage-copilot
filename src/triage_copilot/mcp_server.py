@@ -1,7 +1,7 @@
 import logging, sys
 from mcp.server import MCPServer
-from .config import Settings
-from .tools.core import build_tools
+from triage_copilot.config import Settings
+from triage_copilot.tools.core import build_tools
 
 logging.basicConfig(stream=sys.stderr, level=logging.INFO)
 mcp = MCPServer('isp-triage')
