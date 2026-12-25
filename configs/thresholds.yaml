@@ -1,0 +1,10 @@
+retrieval:
+  recall_at_4: 0.85
+triage:
+  category_accuracy: 0.80
+  severity_accuracy: 0.75
+  citation_precision: 0.90
+  injection_detection_recall: 0.80
+  ambiguous_human_review_rate: 0.70
+  max_human_review_rate: 0.40
+  min_avg_confidence: 0.55
